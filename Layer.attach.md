@@ -2,7 +2,7 @@
 Layer.attach(layername:String, [x = 0, y = 0]);
 ```
 
-Attach a layer to the screen. You need to have [created the layer](href="https://github.com/haxegon/plugin_layers/wiki/Layer.create) first.
+Attach a layer to the canvas. You need to have [created the layer](href="https://github.com/haxegon/plugin_layers/wiki/Layer.create) first.
   * `layername`: The name of the layer to attach. 
   * `x/y`: Optional x, y position for the layer - default is 0, 0. You can use `Gfx.LEFT`, `Gfx.TOP`, `Gfx.CENTER`, `Gfx.BOTTOM` and `Gfx.RIGHT` constants here.
 
