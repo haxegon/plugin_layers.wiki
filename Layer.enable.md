@@ -1,1 +1,1 @@
-All Haxegon have an enable() function, which is optional. You don't need to call this.
+All Haxegon plugins have an `enable()` function, which is optional. You don't need to call this.
